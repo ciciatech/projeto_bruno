@@ -39,7 +39,7 @@ description: Configuração e regras de deploy via Coolify para o projeto Bruno
 ## Endpoints úteis da API Coolify
 
 ```bash
-TOKEN="3|Oq2dlr3XaeysO89IdzrUm80O9B1yyD1tJzFHLO2O4db663ee"
+TOKEN="$(~/.claude/skills/ciciatech-secrets/scripts/secret.sh get coolify-api)"
 BASE="https://painel.ciciacademy.com.br/api/v1"
 
 # Listar applications
